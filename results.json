@@ -27,7 +27,7 @@
         "sequence_accuracy": 1.0
       }
     ],
-    "seconds": 4.746453799773008
+    "seconds": 8.27836069976911
   },
   "without_positions": {
     "history": [
@@ -57,6 +57,6 @@
         "sequence_accuracy": 0.0
       }
     ],
-    "seconds": 4.644020599778742
+    "seconds": 4.679530400317162
   }
 }

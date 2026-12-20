@@ -6,6 +6,7 @@ import time
 import torch
 from torch import nn
 import torch.nn.functional as F
+import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 
@@ -74,6 +75,9 @@ def experiment(positions, epochs):
                 pred = torch.cat([model(x).argmax(-1) for x in test.split(64)])
             history.append({"epoch": epoch+1, "token_accuracy": float((pred == test.flip(1)).float().mean()),
                             "sequence_accuracy": float((pred == test.flip(1)).all(1).float().mean())})
+    if positions:
+        np.savez_compressed(ROOT/"demo_model.npz",
+                            **{k:v.detach().cpu().numpy() for k,v in model.state_dict().items()})
     return {"history": history, "seconds": time.perf_counter()-start}
 
 
