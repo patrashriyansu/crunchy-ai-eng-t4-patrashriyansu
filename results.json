@@ -1,0 +1,62 @@
+{
+  "with_positions": {
+    "history": [
+      {
+        "epoch": 5,
+        "token_accuracy": 1.0,
+        "sequence_accuracy": 1.0
+      },
+      {
+        "epoch": 10,
+        "token_accuracy": 1.0,
+        "sequence_accuracy": 1.0
+      },
+      {
+        "epoch": 15,
+        "token_accuracy": 1.0,
+        "sequence_accuracy": 1.0
+      },
+      {
+        "epoch": 20,
+        "token_accuracy": 1.0,
+        "sequence_accuracy": 1.0
+      },
+      {
+        "epoch": 25,
+        "token_accuracy": 1.0,
+        "sequence_accuracy": 1.0
+      }
+    ],
+    "seconds": 4.746453799773008
+  },
+  "without_positions": {
+    "history": [
+      {
+        "epoch": 5,
+        "token_accuracy": 0.271728515625,
+        "sequence_accuracy": 0.0
+      },
+      {
+        "epoch": 10,
+        "token_accuracy": 0.273681640625,
+        "sequence_accuracy": 0.0
+      },
+      {
+        "epoch": 15,
+        "token_accuracy": 0.274658203125,
+        "sequence_accuracy": 0.0
+      },
+      {
+        "epoch": 20,
+        "token_accuracy": 0.2789306640625,
+        "sequence_accuracy": 0.0
+      },
+      {
+        "epoch": 25,
+        "token_accuracy": 0.2744140625,
+        "sequence_accuracy": 0.0
+      }
+    ],
+    "seconds": 4.644020599778742
+  }
+}
