@@ -11,3 +11,7 @@ This implementation builds attention from linear projections, matrix products an
 The public demo runs the saved trained model using NumPy. Training and evaluation scripts remain available locally.
 
 Install `requirements-web.txt` and run `python web_demo.py`. Open port 8000 or the port set by `PORT`.
+
+## Deployment
+
+[Open the public demo](https://crunchy-ai-eng-t4-patrashriyansu.onrender.com)
